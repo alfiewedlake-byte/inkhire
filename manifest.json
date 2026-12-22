@@ -1,0 +1,49 @@
+{
+ "name": "InkHire",
+ "short_name": "InkHire",
+ "description": "Guest spots, residencies, chair rental and apprenticeships at UK tattoo studios.",
+ "lang": "en-GB",
+ "id": "./",
+ "start_url": "./#today",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#fafafb",
+ "theme_color": "#fafafb",
+ "categories": [
+  "business",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "./icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "./icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "./icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Find a chair",
+   "url": "./#board"
+  },
+  {
+   "name": "Planner",
+   "url": "./#planner"
+  },
+  {
+   "name": "New consent form",
+   "url": "./#forms"
+  }
+ ]
+}
