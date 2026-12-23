@@ -7,5 +7,7 @@
 /abroad /#abroad 302
 /classes /#classes 302
 /council /#council 302
+/account /#account 302
+/paid /#paid 302
 /studios /#founding 302
 https://inkhire-uk.netlify.app/* https://inkhire.co.uk/:splat 301!
