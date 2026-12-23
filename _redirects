@@ -9,5 +9,10 @@
 /council /#council 302
 /account /#account 302
 /paid /#paid 302
+/sponsor /#sponsor 302
+/join/:name /#from-:name 302
 /studios /#founding 302
+/chairs https://api.inkhire.co.uk/chairs 200
+/chairs/* https://api.inkhire.co.uk/chairs/:splat 200
+/sitemap-chairs.xml https://api.inkhire.co.uk/chairs/sitemap.xml 200
 https://inkhire-uk.netlify.app/* https://inkhire.co.uk/:splat 301!

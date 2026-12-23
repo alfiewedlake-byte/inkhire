@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-GUNYqiq15PKlaXsaRwqlEgZnnsS6jOKWEH5kaZN72gU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-VkzzwqqgTV3vYVXHcQYJh5ypZHgYZRr+zce04TiEW3s='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()

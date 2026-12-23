@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://inkhire.co.uk/sitemap.xml
+Sitemap: https://inkhire.co.uk/sitemap-chairs.xml
