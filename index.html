@@ -42,7 +42,7 @@
   var installed = window.top === window && (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches || !!window.Capacitor);
   // On the real site a page past the front one is only for people who've signed in, so there's no point drawing its frame for anyone else
   var out = false; try { out = !!document.querySelector('meta[name="inkhire-api"]') && !localStorage.getItem("inkhire.key"); } catch (e) {}
-  d.dataset.first = /^(today|board|calendar|interviews|planner|forms|inks|training|checks|profile|chat|community|classes|account|privacy|terms|abroad|rules|council|more|class-.+)$/.test(page) || ((!page || page === "home") && installed) ? (out ? "none" : "app") : /^(join|signin|(in|new|with)-.+)$/.test(page) ? "none" : "site";
+  d.dataset.first = /^(today|board|calendar|interviews|planner|forms|inks|training|checks|profile|chat|community|classes|account|privacy|terms|abroad|rules|council|more|admin|class-.+)$/.test(page) || ((!page || page === "home") && installed) ? (out ? "none" : "app") : /^(join|signin|(in|new|with)-.+)$/.test(page) ? "none" : "site";
 })();
 </script>
 </head>
