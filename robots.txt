@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://inkhire.co.uk/sitemap.xml
