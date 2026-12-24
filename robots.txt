@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Sitemap: https://inkhire.co.uk/sitemap.xml
 Sitemap: https://inkhire.co.uk/sitemap-chairs.xml
+Sitemap: https://inkhire.co.uk/sitemap-conventions.xml
+Sitemap: https://inkhire.co.uk/sitemap-studios.xml

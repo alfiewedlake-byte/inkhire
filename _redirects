@@ -1,4 +1,5 @@
 /join /#join 302
+/chair /#chair 302
 /board /#board 302
 /plans /#plans 302
 /privacy /#privacy 302
@@ -10,9 +11,16 @@
 /account /#account 302
 /paid /#paid 302
 /sponsor /#sponsor 302
+/post-a-chair /#chair 302
 /join/:name /#from-:name 302
 /studios /#founding 302
 /chairs https://api.inkhire.co.uk/chairs 200
 /chairs/* https://api.inkhire.co.uk/chairs/:splat 200
 /sitemap-chairs.xml https://api.inkhire.co.uk/chairs/sitemap.xml 200
+/conventions https://api.inkhire.co.uk/conventions 200
+/conventions/* https://api.inkhire.co.uk/conventions/:splat 200
+/sitemap-conventions.xml https://api.inkhire.co.uk/conventions/sitemap.xml 200
+/studio /studios 302
+/studio/* https://api.inkhire.co.uk/studio/:splat 200
+/sitemap-studios.xml https://api.inkhire.co.uk/studio/sitemap.xml 200
 https://inkhire-uk.netlify.app/* https://inkhire.co.uk/:splat 301!
