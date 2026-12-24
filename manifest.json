@@ -1,7 +1,7 @@
 {
  "name": "InkHire",
  "short_name": "InkHire",
- "description": "Guest spots, residencies, chair rental and apprenticeships at tattoo studios, anywhere in the world.",
+ "description": "Guest spots, residencies, chair rental and apprenticeships at tattoo studios.",
  "lang": "en-GB",
  "id": "./",
  "start_url": "./#today",
