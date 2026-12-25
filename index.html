@@ -30,10 +30,21 @@
 <link rel="icon" type="image/png" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1260x2736.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1320x2868.png">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/dm-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/gloock.woff2" crossorigin>
 <link rel="stylesheet" href="./app.css">
-<link rel="modulepreload" href="./js/chunk-6OQCE24I.js">
+<link rel="modulepreload" href="./js/chunk-2NWNKVVP.js">
 <script>
 // Before anything is drawn: the colours this person chose, and which page they're opening
 (function () {
@@ -45,9 +56,9 @@
   var out = false; try { out = !!document.querySelector('meta[name="inkhire-api"]') && !localStorage.getItem("inkhire.key"); } catch (e) {}
   // The offer for studios round Milton Keynes isn't for anybody abroad, so it doesn't flash up while the code's arriving
   try { if (!/^(Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)|GB|UTC|Etc\/.*)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "GB")) d.dataset.far = ""; } catch (e) {}
-  d.dataset.first = /^(today|board|calendar|interviews|planner|forms|inks|training|checks|profile|chat|community|cons|classes|account|privacy|terms|abroad|rules|council|more|admin|class-.+)$/.test(page) || ((!page || page === "home") && installed) ? (out ? "none" : "app") : /^(join|signin|sponsor|(in|new|with|from|quiet|sponsor)-.+)$/.test(page) ? "none" : "site";
+  d.dataset.first = /^(today|board|calendar|interviews|planner|forms|inks|training|checks|profile|chat|community|cons|classes|account|privacy|terms|abroad|rules|council|app|more|admin|class-.+)$/.test(page) || ((!page || page === "home") && installed) ? (out ? "none" : "app") : /^(join|signin|sponsor|(in|new|with|from|quiet|sponsor)-.+)$/.test(page) ? "none" : "site";
   // Somebody who's in already is going to want all of it, so it's asked for now
-  if (d.dataset.first === "app") "js/inside-LPBNHFAM.js".split(" ").forEach(function (f) { var l = document.createElement("link"); l.rel = "modulepreload"; l.href = "./" + f; document.head.appendChild(l); });
+  if (d.dataset.first === "app") "js/inside-W4K56ICA.js".split(" ").forEach(function (f) { var l = document.createElement("link"); l.rel = "modulepreload"; l.href = "./" + f; document.head.appendChild(l); });
 })();
 // If the code never arrives, or an old phone can't run it, somebody ought to know, and there ought to be a way to have another go
 (function () {

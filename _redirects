@@ -11,6 +11,7 @@
 /account /#account 302
 /paid /#paid 302
 /sponsor /#sponsor 302
+/app /#app 302
 /post-a-chair /#chair 302
 /join/:name /#from-:name 302
 /studios /#founding 302
