@@ -13,6 +13,7 @@
 /sponsor /#sponsor 302
 /app /#app 302
 /post-a-chair /#chair 302
+/chair/:name /#chair-from-:name 302
 /join/:name /#from-:name 302
 /for/:name /#for-:name 302
 /studios /#founding 302
