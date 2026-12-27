@@ -21,6 +21,17 @@
 /studios /#founding 302
 /leaflet /?utm_source=leaflet#chair-from-leaflet 302
 /twenty /?utm_source=leaflet#founding 302
+/forms /?utm_source=leaflet&utm_content=forms#founding 302
+/ready /?utm_source=leaflet&utm_content=ready#from-leaflet 302
+/summer /?utm_source=leaflet&utm_content=summer#chair-from-leaflet 302
+/apprentice /?utm_source=leaflet&utm_content=apprentice#from-leaflet 302
+/deal /?utm_source=leaflet&utm_content=deal#from-leaflet 302
+/rota /?utm_source=leaflet&utm_content=rota#from-leaflet 302
+/friday13 /?utm_source=leaflet&utm_content=friday13#from-leaflet 302
+/inks /?utm_source=leaflet&utm_content=inks#from-leaflet 302
+/asked /?utm_source=leaflet&utm_content=asked#chair-from-leaflet 302
+/papers /?utm_source=leaflet&utm_content=papers#from-leaflet 302
+/rent /?utm_source=leaflet&utm_content=rent#chair-from-leaflet 302
 /chairs https://api.inkhire.co.uk/chairs 200
 /chairs/* https://api.inkhire.co.uk/chairs/:splat 200
 /sitemap-chairs.xml https://api.inkhire.co.uk/chairs/sitemap.xml 200
