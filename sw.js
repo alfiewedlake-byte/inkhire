@@ -1,6 +1,6 @@
 // InkHire's notifications, and opening with no signal.
 // It keeps InkHire's own files, never anything anybody's written. The newest is always asked for first, so nobody's left looking at an old one: what's kept is only used when there's no answer, or it's taking too long.
-const FILES = ["./","./app.js","./app.css","./manifest.json","./js/chunk-PWERQGHB.js","./js/inside-PEQM6X4M.js","./fonts/dm-sans.woff2","./fonts/gloock.woff2","./icons/icon-192.png"], NAME = "inkhire-e2bd24ff326d"; // Filled in when the site's packed (`pack.mjs`)
+const FILES = ["./","./app.js","./app.css","./manifest.json","./js/chunk-PWERQGHB.js","./js/inside-5H5WOA2F.js","./fonts/dm-sans.woff2","./fonts/gloock.woff2","./icons/icon-192.png"], NAME = "inkhire-959d4b1bc222"; // Filled in when the site's packed (`pack.mjs`)
 const PATIENCE = 3500, at = (f) => new URL(f, self.registration.scope).href;
 /** Gets every file, then lets go of the last lot. Only once the page asks, so switching notifications on never has to wait for it. */
 let filling; const fill = () => (filling ??= (async () => {
