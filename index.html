@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="inkhire-version" content="ac2ef3c13cda">
+<meta name="inkhire-version" content="3fabd1bce061">
 <meta name="inkhire-api" content="https://api.inkhire.co.uk/api">
 <meta name="inkhire-who" content="Alfie Wedlake">
 <meta name="inkhire-email" content="hello@inkhire.co.uk">
@@ -46,7 +46,7 @@
 <link rel="preload" as="font" type="font/woff2" href="./fonts/dm-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/gloock.woff2" crossorigin>
 <link rel="stylesheet" href="./app.css">
-<link rel="modulepreload" href="./js/chunk-PAOIGQJC.js">
+<link rel="modulepreload" href="./js/chunk-ZE2PY4NF.js">
 <script>
 // Before anything is drawn: the colours this person chose, and which page they're opening
 (function () {
@@ -60,7 +60,7 @@
   try { if (!/^(Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)|GB|UTC|Etc\/.*)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "GB")) d.dataset.far = ""; } catch (e) {}
   d.dataset.first = /^(today|board|calendar|interviews|planner|forms|inks|training|checks|profile|chat|community|cons|classes|account|privacy|terms|abroad|rules|council|app|more|admin|class-.+)$/.test(page) || ((!page || page === "home") && installed) ? (out ? "none" : "app") : /^(join|signin|sponsor|(in|new|with|from|for|quiet|sponsor)-.+)$/.test(page) ? "none" : "site";
   // Somebody who's in already is going to want all of it, so it's asked for now
-  if (d.dataset.first === "app") "js/inside-B3ICOOTV.js".split(" ").forEach(function (f) { var l = document.createElement("link"); l.rel = "modulepreload"; l.href = "./" + f; document.head.appendChild(l); });
+  if (d.dataset.first === "app") "js/inside-ZPOY33XR.js".split(" ").forEach(function (f) { var l = document.createElement("link"); l.rel = "modulepreload"; l.href = "./" + f; document.head.appendChild(l); });
 })();
 // If the code never arrives, or an old phone can't run it, somebody ought to know, and there ought to be a way to have another go
 (function () {
@@ -70,7 +70,9 @@
     var p = document.createElement("p"); p.setAttribute("role", "alert"); p.className = "stuck"; p.textContent = "InkHire didn't finish loading. "; var b = document.createElement("button"); b.type = "button"; b.textContent = "Try again"; b.onclick = function () { location.reload(); }; p.appendChild(b); (document.body || document.documentElement).appendChild(p);
     if (api && navigator.onLine) try { fetch(api.content + "/do", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ op: "oops", page: "start", what: what, spot: spot || "" }), keepalive: true }).catch(function () {}); } catch (e) {}
   }
-  addEventListener("error", function (e) { var s = e.target && e.target.tagName === "SCRIPT"; if (s) stuck("The code didn't arrive", e.target.src); else if (e.message && /\.js/.test(e.filename || "")) stuck(e.message, e.filename + ":" + e.lineno + ":" + e.colno); }, true);
+  // Only our own code counts. Instagram and Facebook slip a script of theirs into every page they open, and not letting that in is no reason to say we're broken
+  function ours(u) { u = String(u || ""); return u.indexOf(location.origin + "/") === 0 && /\/(app|js\/[\w-]+)\.js/.test(u); }
+  addEventListener("error", function (e) { var s = e.target && e.target.tagName === "SCRIPT"; if (s) { if (ours(e.target.src)) stuck("The code didn't arrive", e.target.src); } else if (e.message && ours(e.filename)) stuck(e.message, e.filename + ":" + e.lineno + ":" + e.colno); }, true);
   setTimeout(function () { if (navigator.onLine) stuck("It still hadn't started after 25 seconds"); }, 25000);
 })();
 </script>
