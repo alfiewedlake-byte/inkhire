@@ -19,6 +19,7 @@
 /join/:name /#from-:name 302
 /for/:name /#for-:name 302
 /studios /#founding 302
+/leaflet /?utm_source=leaflet#chair-from-alfie 302
 /chairs https://api.inkhire.co.uk/chairs 200
 /chairs/* https://api.inkhire.co.uk/chairs/:splat 200
 /sitemap-chairs.xml https://api.inkhire.co.uk/chairs/sitemap.xml 200
