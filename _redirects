@@ -37,6 +37,7 @@
 /asked /?utm_source=leaflet&utm_content=asked#chair-from-leaflet 302
 /papers /?utm_source=leaflet&utm_content=papers#from-leaflet 302
 /rent /?utm_source=leaflet&utm_content=rent#chair-from-leaflet 302
+/apply/* https://api.inkhire.co.uk/apply/:splat 200
 /chairs https://api.inkhire.co.uk/chairs 200
 /chairs/* https://api.inkhire.co.uk/chairs/:splat 200
 /sitemap-chairs.xml https://api.inkhire.co.uk/chairs/sitemap.xml 200
