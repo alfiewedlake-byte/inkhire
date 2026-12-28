@@ -1,10 +1,12 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Sbg7yGyzszc70HI9M0MHWESxf60QV/YmrcefgvP5f4Q='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-lbxZ3m7l6cC58tgZEeOGUQuVEohbJZ8BZeNgzyv9pss='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk https://tiles.openfreemap.org; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
 /atlas/*
   Cache-Control: public, max-age=86400
+/vendor/*
+  Cache-Control: public, max-age=604800
 /js/*
   Cache-Control: public, max-age=31536000, immutable

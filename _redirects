@@ -23,6 +23,8 @@
 /studios /#founding 302
 /founding /?utm_source=message#founding 302
 /tell /#tell 302
+/fees /#fees 302
+/fees/:name /#fees-:name 302
 /free /?utm_source=message#from-leaflet 302
 /leaflet /?utm_source=leaflet#chair-from-leaflet 302
 /twenty /?utm_source=leaflet#founding 302
