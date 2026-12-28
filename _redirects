@@ -12,6 +12,8 @@
 /paid /#paid 302
 /sponsor /#sponsor 302
 /app /#app 302
+/georgia /guides/tattoo-license/georgia/ 302
+/atlanta /?town=Atlanta%2C%20Georgia&utm_source=instagram#tell 302
 /post-a-chair /#chair 302
 /chair/:name /#chair-from-:name 302
 /code /#code 302
