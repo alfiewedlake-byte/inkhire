@@ -47,6 +47,7 @@
 /conventions/* https://api.inkhire.co.uk/conventions/:splat 200
 /sitemap-conventions.xml https://api.inkhire.co.uk/conventions/sitemap.xml 200
 /studio /studios 302
+/artist/* https://api.inkhire.co.uk/artist/:splat 200
 /studio/* https://api.inkhire.co.uk/studio/:splat 200
 /sitemap-studios.xml https://api.inkhire.co.uk/studio/sitemap.xml 200
 https://inkhire-uk.netlify.app/* https://inkhire.co.uk/:splat 301!
