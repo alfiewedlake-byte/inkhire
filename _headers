@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-88HTh3Ljdu/CtN2Z5+YhYLwr3zjJx7HB9zueO7u5qWU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk https://tiles.openfreemap.org; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-IyV0H+MatPfj+dO5cL71ud5WPjTmE7SM/4FNdfCIDeI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.inkhire.co.uk; media-src 'self' data: blob: https://api.inkhire.co.uk; font-src 'self'; connect-src 'self' https://api.inkhire.co.uk https://tiles.openfreemap.org; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
