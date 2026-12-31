@@ -17,6 +17,7 @@
 /with/:name /#aff-:name 302
 /invite/:name /#invite-:name 302
 /affiliate /#affiliate 302
+/affiliates /#affiliates 302
 /post-a-chair /#chair 302
 /chair/:name /#chair-from-:name 302
 /code /#code 302
